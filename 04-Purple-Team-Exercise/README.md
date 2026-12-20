@@ -17,7 +17,7 @@ The environment consists of two Ubuntu virtual machines deployed in separate net
 
 ### Architecture Diagram
 
-![Lab Architecture](architecture/lab-architecture.png)
+![Purple Team Architecture](architecture/purple-team-architecture.png)
 
 ## Technology Stack
 
